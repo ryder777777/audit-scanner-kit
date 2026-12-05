@@ -1,0 +1,5 @@
+{
+  "repo": "openzeppelin/openzeppelin-contracts",
+  "last_seen_sha": "SET-BY-FIRST-RUN",
+  "note": "demo target — replace with your own repo; watch.py fills last_seen_sha on first run"
+}
